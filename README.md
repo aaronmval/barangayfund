@@ -106,7 +106,7 @@ To deploy the included Soroban contract again:
 
 ## Team
 
-- Aaron Mark Valiente - @[github-username]
+- Aaron Mark Valiente - @aaronmval
 
 ## Known Limitations
 
